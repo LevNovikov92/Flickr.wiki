@@ -10,4 +10,4 @@ While the user is scrolling very fast tasks for loading images which are already
 
 If Activity will be recreated user request will be restored.
 
-NOTE: due to task time limitation only critical code is covered.
+NOTE: due to task time limitation only critical code is covered by tests.
