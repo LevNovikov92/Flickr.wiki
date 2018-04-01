@@ -8,4 +8,6 @@ The application has two-level image caching: the first one is a fixed-size in-me
 
 While the user is scrolling very fast tasks for loading images which are already invisible will be canceled.
 
+If Activity will be recreated user request will be restored.
+
 NOTE: due to task time limitation only critical code is covered.
